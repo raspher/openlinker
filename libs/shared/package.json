@@ -87,7 +87,7 @@
   },
   "dependencies": {
     "redis": "4.6.12",
-    "sanitize-html": "^2.17.7"
+    "sanitize-html": "^2.18.2"
   },
   "peerDependencies": {
     "@nestjs/common": "^10.0.0",
